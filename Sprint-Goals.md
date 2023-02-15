@@ -26,4 +26,4 @@
 
 ## June 15
 
-1. First draft of the report.
+1. First draft of the mid term report.
