@@ -7,3 +7,4 @@
 * How much computation power does each mapping method requires?
 * Storage space required for each mapping method.
 * The final implementation should be runnable on HSR.
+* Access to work lab PC for RnD works.
