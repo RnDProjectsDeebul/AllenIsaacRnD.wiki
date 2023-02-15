@@ -23,3 +23,7 @@
 2. Start creating challenging GAZEBO environments to test the limit of the 2D mapping and localization algorithms.
 3. Identify the evaluation matrices that can be used for comparison of different algorithms.
 4. Continue survey of 2 semantic SLAM algorithms and collecting their implementations.
+
+## June 15
+
+1. First draft of the report.
