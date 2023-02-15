@@ -14,6 +14,7 @@
 2. Start survey of atleast 1 semantic SLAM algorithms.
 3. Collect semantic SLAM algorithm implementations.
 4. Try this algorithm on the GAZEBO environments created in previous sprint.
+5. Identifying and comparing different ways of storing a map.
 5. Also collect some public 3D dataset which can be used for testing the above algorithms.
 
 ## May 15
