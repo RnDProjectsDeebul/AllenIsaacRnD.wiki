@@ -6,3 +6,19 @@
 2. Familiarize with mapping algorithms both theoretically and ROS implementation - Gmapping, Hector SLAM, Google cartographer, Karto SLAM, RTAB map, Octo map.
 3. Familiarize with localization algorithm both theoretically and ROS implementation - AMCL.
 4. Create a ROS package with launch files to bring-up the environments(minimal environment and complex room) and robot model. That is, setting up the workflow such that each SLAM algorithm above can be tested on this common environment.
+5. Also setup the workflow such that the algorithm can be tested on a rosbag file instead of a GAZEBO environment.
+
+## April 15
+
+1. Survey of papers related with challenges in AMCL and other later modified versions of AMCL.
+2. Start survey of atleast 1 semantic SLAM algorithms.
+3. Collect semantic SLAM algorithm implementations.
+4. Try this algorithm on the GAZEBO environments created in previous sprint.
+5. Also collect some public 3D dataset which can be used for testing the above algorithms.
+
+## May 15
+
+1. Identify the challenges with AMCL on 2D world.
+2. Start creating challenging GAZEBO environments to test the limit of the 2D mapping and localization algorithms.
+3. Identify the evaluation matrices that can be used for comparison of different algorithms.
+4. Continue survey of 2 semantic SLAM algorithms and collecting their implementations.
