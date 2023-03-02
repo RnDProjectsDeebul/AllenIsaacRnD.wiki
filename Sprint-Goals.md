@@ -2,13 +2,21 @@
 
 ## March 15
 
+1. Make QuadricSLAM work.
+2. check whether other detectors can be used in QuadricSLAM.
+3. Block diagram of the working principle of QuadricSLAM. 
+4. Familiarize with the factor graphs.
+
+
+## TO DO
+
 1. Create or collect world models that can be used in Gazebo for SLAM.
 2. Familiarize with mapping algorithms both theoretically and ROS implementation - Gmapping, Hector SLAM, Google cartographer, Karto SLAM, RTAB map, Octo map.
 3. Familiarize with localization algorithm both theoretically and ROS implementation - AMCL.
 4. Create a ROS package with launch files to bring-up the environments(minimal environment and complex room) and robot model. That is, setting up the workflow such that each SLAM algorithm above can be tested on this common environment.
 5. Also setup the workflow such that the algorithm can be tested on a rosbag file instead of a GAZEBO environment.
 
-## April 15
+## TO DO
 
 1. Survey of papers related with challenges in AMCL and other later modified versions of AMCL.
 2. Start survey of atleast 1 semantic SLAM algorithms.
@@ -17,13 +25,13 @@
 5. Identifying and comparing different ways of storing a map.
 5. Also collect some public 3D dataset which can be used for testing the above algorithms.
 
-## May 15
+## TO DO
 
 1. Identify the challenges with AMCL on 2D world.
 2. Start creating challenging GAZEBO environments to test the limit of the 2D mapping and localization algorithms.
 3. Identify the evaluation matrices that can be used for comparison of different algorithms.
 4. Continue survey of 2 semantic SLAM algorithms and collecting their implementations.
 
-## June 15
+## TO DO
 
 1. First draft of the mid term report.
