@@ -3,9 +3,9 @@
 ## March 15
 
 1. Make QuadricSLAM work.
-2. check whether other detectors can be used in QuadricSLAM.
-3. Block diagram of the working principle of QuadricSLAM. 
-4. Familiarize with the factor graphs.
+2. check whether other detectors can be used in QuadricSLAM. <Not Done>
+3. Block diagram of the working principle of QuadricSLAM. <Not Done>
+4. Familiarize with the factor graphs. <Not Done>
 
 
 ## TO DO
