@@ -2,10 +2,18 @@
 
 ## March 15
 
-1. Make QuadricSLAM work.
-2. check whether other detectors can be used in QuadricSLAM. = Not Done
-3. Block diagram of the working principle of QuadricSLAM. = Not Done
-4. Familiarize with the factor graphs. = Not Done
+1. [x] Make QuadricSLAM work. - [Made sample example runnable]
+2. [ ] Check whether other detectors can be used in QuadricSLAM.
+3. [ ] Block diagram of the working principle of QuadricSLAM.
+4. [ ] Familiarize with the factor graphs.
+
+## April 15
+
+1. [ ] Fix the data assosciator part and make QuadricSLAM work on TUM dataset.
+2. [ ] Define what is quadrics, equations of a quadric and plot a quadric. what are the advantages and disadvantages of quadric?
+3. [ ] Understand the code and prepare Block diagram of workflow of the QuadricSLAM.
+4. [ ] Tutorial for understanding factor graphs in GTSAM for landmark-based SLAM.
+5. [ ] Change the detection model in QuadricSLAM and either use ARUCO marker based detection or a simple object detector for performing the SLAM operation. 
 
 
 ## TO DO
