@@ -8,3 +8,10 @@
 * Storage space required for each mapping method.
 * The final implementation should be runnable on HSR.
 * Access to work lab PC for RnD works.
+
+## Mar 15
+
+* Focus on QuadricSlam. Understand how a quadrics is defined, equations for it and how to plot a quadrics.
+* Debug the code, understand the workflow of the code and prepare a block diagram.
+* Try to fix the data assosciator part to make QuadricSLAM work on TUM dataset.
+* Try different detectors instead of default detectron-based detection.
