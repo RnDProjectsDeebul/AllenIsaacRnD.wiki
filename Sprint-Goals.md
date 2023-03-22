@@ -2,10 +2,10 @@
 
 ## March 15
 
-1. [x] Make QuadricSLAM work. - [Made sample example runnable]
-2. [ ] Check whether other detectors can be used in QuadricSLAM.
-3. [ ] Block diagram of the working principle of QuadricSLAM.
-4. [ ] Familiarize with the factor graphs.
+1. :heavy_check_mark: Make QuadricSLAM work. - [Made sample example runnable]
+2. :heavy_multiplication_x: Check whether other detectors can be used in QuadricSLAM.
+3. :heavy_multiplication_x: Block diagram of the working principle of QuadricSLAM.
+4. :heavy_multiplication_x: Familiarize with the factor graphs.
 
 ## April 15
 
