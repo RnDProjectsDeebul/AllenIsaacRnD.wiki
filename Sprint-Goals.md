@@ -13,7 +13,8 @@
 2. [ ] Define what is quadrics, equations of a quadric and plot a quadric. what are the advantages and disadvantages of quadric?
 3. [ ] Understand the code and prepare Block diagram of workflow of the QuadricSLAM.
 4. [ ] Tutorial for understanding factor graphs in GTSAM for landmark-based SLAM.
-5. [ ] Change the detection model in QuadricSLAM and either use ARUCO marker based detection or a simple object detector for performing the SLAM operation. 
+5. [ ] Change the detection model in QuadricSLAM and either use ARUCO marker based detection or a simple object detector for performing the SLAM operation.
+6. [ ] Brief note on the summary of the paper related with QuadricSLAM.
 
 
 ## TO DO
