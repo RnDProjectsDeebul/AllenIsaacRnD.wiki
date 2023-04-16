@@ -1,5 +1,14 @@
 # Sprint Goals
 
+## April 15
+
+1. :heavy_check_mark: Fix the data assosciator part and make QuadricSLAM work on TUM dataset.
+2. [ ] Define what is quadrics, equations of a quadric and plot a quadric. what are the advantages and disadvantages of quadric?
+3. [ ] Understand the code and prepare Block diagram of workflow of the QuadricSLAM.
+4. [ ] Tutorial for understanding factor graphs in GTSAM for landmark-based SLAM.
+5. :heavy_check_mark: Make dataloader to load the BOP dataset and make it run on quadricslam.
+6. [ ] Brief note on the summary of the paper related with QuadricSLAM.
+
 ## March 15
 
 1. :heavy_check_mark: Make QuadricSLAM work. - [Made sample example runnable]
@@ -7,14 +16,11 @@
 3. :heavy_multiplication_x: Block diagram of the working principle of QuadricSLAM.
 4. :heavy_multiplication_x: Familiarize with the factor graphs.
 
-## April 15
 
-1. [ ] Fix the data assosciator part and make QuadricSLAM work on TUM dataset.
-2. [ ] Define what is quadrics, equations of a quadric and plot a quadric. what are the advantages and disadvantages of quadric?
-3. [ ] Understand the code and prepare Block diagram of workflow of the QuadricSLAM.
-4. [ ] Tutorial for understanding factor graphs in GTSAM for landmark-based SLAM.
-5. [ ] Change the detection model in QuadricSLAM and either use ARUCO marker based detection or a simple object detector for performing the SLAM operation.
-6. [ ] Brief note on the summary of the paper related with QuadricSLAM.
+
+
+
+
 
 
 ## TO DO
