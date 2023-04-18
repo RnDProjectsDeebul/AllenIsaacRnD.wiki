@@ -4,7 +4,7 @@
 
 1. :heavy_check_mark: Fix the data assosciator part and make QuadricSLAM work on TUM dataset.
 2. [ ] Define what is quadrics, equations of a quadric and plot a quadric. what are the advantages and disadvantages of quadric?
-3. [ ] Understand the code and prepare Block diagram of workflow of the QuadricSLAM.
+3. :heavy_check_mark: Understand the code and prepare Block diagram of workflow of the QuadricSLAM.
 4. :heavy_check_mark: Tutorial for understanding factor graphs in GTSAM for landmark-based SLAM.
 5. :heavy_check_mark: Make dataloader to load the BOP dataset and make it run on quadricslam.
 6. [ ] Brief note on the summary of the paper related with QuadricSLAM.
