@@ -1,13 +1,21 @@
 # Sprint Goals
 
+## May 15
+
+1. [ ] Quadric and QuadricSLAM summary create in the form of pdf from notebook.
+2. [ ] Make OA-SLAM working in local system.
+3. [ ] Create block diagram of the working of OA-SLAM.
+4. [ ] OA-SLAM paper summary.
+5. [ ] Compare the BOP Dataset estimated and ground truth of the objects.
+
 ## April 15
 
 1. :heavy_check_mark: Fix the data assosciator part and make QuadricSLAM work on TUM dataset.
-2. [ ] Define what is quadrics, equations of a quadric and plot a quadric. what are the advantages and disadvantages of quadric?
+2. :heavy_multiplication_x: Define what is quadrics, equations of a quadric and plot a quadric. what are the advantages and disadvantages of quadric?
 3. :heavy_check_mark: Understand the code and prepare Block diagram of workflow of the QuadricSLAM.
 4. :heavy_check_mark: Tutorial for understanding factor graphs in GTSAM for landmark-based SLAM.
 5. :heavy_check_mark: Make dataloader to load the BOP dataset and make it run on quadricslam.
-6. [ ] Brief note on the summary of the paper related with QuadricSLAM.
+6. :heavy_multiplication_x: Brief note on the summary of the paper related with QuadricSLAM.
 
 ## March 15
 
