@@ -7,7 +7,8 @@
 3. [ ] Create block diagram of the working of OA-SLAM.
 4. [ ] OA-SLAM paper summary.
 5. [ ] Compare the BOP Dataset estimated and ground truth of the objects by visualizing the pose of the object rather than quadrics in matplotlib.
-6. [ ] Metrics to compare the ground truth and estimated pose of the object.
+6. [ ] Metrics to compare the ground truth and estimated pose of the object.(cpu load, pose accuracy, pose error, run time)
+7. [ ] Midterm report - comparison of quadricslam and OA-SLAM on BOP dataset. 
 
 ## April 15
 
