@@ -3,7 +3,7 @@
 ## May 15
 
 1. [ ] Quadric and QuadricSLAM summary create in the form of pdf from notebook.
-2. [ ] Make OA-SLAM working in local system.
+2. :heavy_check_mark: Make OA-SLAM working in local system.
 3. [ ] Create block diagram of the working of OA-SLAM.
 4. [ ] OA-SLAM paper summary.
 5. [ ] Compare the BOP Dataset estimated and ground truth of the objects by visualizing the pose of the object rather than quadrics in matplotlib.
