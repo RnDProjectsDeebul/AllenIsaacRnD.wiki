@@ -1,13 +1,13 @@
 # Sprint Goals
 
-## May 15
+## June 07 - Mid term
 
-1. [ ] Quadric and QuadricSLAM summary create in the form of pdf from notebook.
+1. :heavy_check_mark: Quadric and QuadricSLAM summary create in the form of pdf from notebook.
 2. :heavy_check_mark: Make OA-SLAM working in local system.
 3. [ ] Create block diagram of the working of OA-SLAM.
 4. [ ] OA-SLAM paper summary.
-5. [ ] Compare the BOP Dataset estimated and ground truth of the objects by visualizing the pose of the object rather than quadrics in matplotlib.
-6. [ ] Metrics to compare the ground truth and estimated pose of the object.(cpu load, pose accuracy, pose error, run time)
+5. :heavy_check_mark: Compare the BOP Dataset estimated and ground truth of the objects by visualizing the pose of the object rather than quadrics in matplotlib.
+6. :heavy_check_mark: Metrics to compare the ground truth and estimated pose of the object.(cpu load, pose accuracy, pose error, run time)
 7. [ ] Midterm report - comparison of quadricslam and OA-SLAM on BOP dataset. 
 
 ## April 15
