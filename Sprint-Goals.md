@@ -1,5 +1,19 @@
 # Sprint Goals
 
+## August 31
+
+- [ ] System profile evaluation code implement and try on QuadricSLAM and OA-SLAM
+- [ ] Clean scripts for automating the plot generation from the output of QuadricSLAM and OA-SLAM
+- [ ] Collect the BOP dataset generator from Sathwik and setup in my system.
+- [ ] Perform QuadricSLAM and OA-SLAM on a dataset generated.
+- [ ] Generate 10 datasets via cluster or my laptop (get access to the cluster)
+- [ ] Perform QuadricSLAM and OA-SLAM on the 10 datasets
+- [ ] Update results in the report with plots as per the experiment results
+- [ ] OA-SLAM theory section in report complete
+- [ ] OA-SLAM code explanation in report complete
+- [ ] Comparative Evaluation of QuadricSLAM and OA-SLAM - both based on implementation theory and evaluation results
+- [ ] Refine the report and share it with professor on Aug 31
+
 ## June 07 - Mid term
 
 1. :heavy_check_mark: Quadric and QuadricSLAM summary create in the form of pdf from notebook.
