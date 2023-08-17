@@ -2,8 +2,8 @@
 
 ## August 31
 
-- [ ] System profile evaluation code implement and try on QuadricSLAM and OA-SLAM
-- [ ] Clean scripts for automating the plot generation from the output of QuadricSLAM and OA-SLAM
+- :heavy_check_mark: System profile evaluation code implement and try on QuadricSLAM and OA-SLAM
+- :heavy_check_mark: Clean scripts for automating the plot generation from the output of QuadricSLAM and OA-SLAM
 - [ ] Collect the BOP dataset generator from Sathwik and setup in my system.
 - [ ] Perform QuadricSLAM and OA-SLAM on a dataset generated.
 - [ ] Generate 10 datasets via cluster or my laptop (get access to the cluster)
