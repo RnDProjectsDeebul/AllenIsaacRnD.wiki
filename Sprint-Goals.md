@@ -4,10 +4,10 @@
 
 - :heavy_check_mark: System profile evaluation code implement and try on QuadricSLAM and OA-SLAM
 - :heavy_check_mark: Clean scripts for automating the plot generation from the output of QuadricSLAM and OA-SLAM
-- [ ] Collect the BOP dataset generator from Sathwik and setup in my system.
+- :heavy_check_mark: Collect the BOP dataset generator from Sathwik and setup in my system.
 - [ ] Perform QuadricSLAM and OA-SLAM on a dataset generated.
-- [ ] Generate 10 datasets via cluster or my laptop (get access to the cluster)
-- [ ] Perform QuadricSLAM and OA-SLAM on the 10 datasets
+- [ ] Generate 5 datasets via cluster or my laptop (get access to the cluster)
+- [ ] Perform QuadricSLAM and OA-SLAM on the 5 datasets
 - [ ] Update results in the report with plots as per the experiment results
 - [ ] OA-SLAM theory section in report complete
 - [ ] OA-SLAM code explanation in report complete
