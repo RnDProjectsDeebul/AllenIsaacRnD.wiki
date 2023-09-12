@@ -1,6 +1,6 @@
 # Sprint Goals
 
-## August 31
+## Sept 15
 
 - :heavy_check_mark: System profile evaluation code implement and try on QuadricSLAM and OA-SLAM
 - :heavy_check_mark: Clean scripts for automating the plot generation from the output of QuadricSLAM and OA-SLAM
@@ -11,8 +11,8 @@
 - [ ] Update results in the report with plots as per the experiment results
 - :heavy_check_mark: OA-SLAM theory section in report complete
 - [ ] OA-SLAM code explanation in report complete
-- [ ] Comparative Evaluation of QuadricSLAM and OA-SLAM - both based on implementation theory and evaluation results
-- [ ] Refine the report and share it with professor on Sept 03
+- :heavy_check_mark: Comparative Evaluation of QuadricSLAM and OA-SLAM - both based on implementation theory and evaluation results
+- :heavy_check_mark: Refine the report and share it with professor on Sept 03
 
 ## June 07 - Mid term
 
